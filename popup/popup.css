@@ -1,0 +1,108 @@
+body {
+    background-color: #0d0f12;
+    color: #ffffff;
+    font-family: Graphik-Regular-Web, Arial, sans-serif;
+    width: 300px;
+    padding: 20px;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+h2 {
+    font-size: 18px;
+    margin: 0 0 15px 0;
+}
+
+label {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+    cursor: pointer;
+    letter-spacing: 1px;
+}
+
+input[type="checkbox"] {
+    display: none;
+}
+
+.checkbox-custom {
+    width: 18px;
+    height: 18px;
+    border: 2px solid #0d9488;
+    border-radius: 3px;
+    margin-right: 10px;
+    position: relative;
+}
+
+input[type="checkbox"]:checked + .checkbox-custom::after {
+    content: '\2714';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: #0d9488;
+    font-size: 14px;
+}
+
+button {
+    background-color: #0d9488;
+    border: none;
+    color: white;
+    font-family: Graphik-Regular-Web, sans-serif;
+    font-weight: bold;
+    padding: 10px 15px;
+    font-size: 14px;
+    margin-top: 10px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+button:hover {
+    background-color: #0d9488;
+}
+
+a.made-by {
+    margin-top: auto;
+    text-align: center;
+    font-size: 12px;
+    color: #8a9baa;
+    padding-top: 15px;
+    text-decoration: none;
+}
+
+header .logo {
+    width: 200px;
+    height: auto;
+    margin-bottom: 25px;
+}
+
+header{
+    text-align: center;
+}
+
+ .tooltip-label {
+     position: relative;
+     cursor: pointer;
+ }
+
+.tooltip-text {
+    visibility: hidden;
+    width: 280px;
+    background-color: rgba(85, 85, 85, 0.86);
+    color: #fff;
+    text-align: center;
+    border-radius: 5px;
+    padding: 5px 0;
+    position: absolute;
+    z-index: 1;
+    bottom: 125%;
+    margin-left: 10px;
+    opacity: 0;
+    transition: opacity 0.3s;
+}
+
+.tooltip-label:hover .tooltip-text {
+    visibility: visible;
+    opacity: 1;
+}

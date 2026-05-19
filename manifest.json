@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "Watchalizd",
+  "version": "1.0",
+  "description": "Adds streaming links to Serializd",
+  "permissions": [
+    "activeTab",
+    "storage",
+    "scripting"
+  ],
+  "host_permissions": [
+    "https://www.serializd.com/*"
+  ],
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_icon": "assets/icon/favicon-l.png"
+  },
+  "content_scripts": [{
+    "matches": [
+      "https://www.serializd.com/show/*"
+    ],
+    "js": ["content/styles.js", "content/iframe.js", "content/dataFetch.js", "main.js"],
+    "run_at": "document_idle"
+  }],
+  "web_accessible_resources": [{
+    "resources": ["playerPage/player.html"],
+    "matches": ["https://www.serializd.com/*"]
+  }]
+}
